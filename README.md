@@ -47,4 +47,6 @@ The prototype stores course-completion progress locally in the browser.
 
 **Data sources:** Course details and programme requirements were compiled from University of Macau course materials, including course syllabi, study plans and course-structure flowcharts. Class schedules were based on available timetable information. Teacher and course reviews were collected from third-party student-review platforms. If information for a particular course or class section was unavailable, representative values were simulated for demonstration. These simulated details are illustrative only and are not official course offerings or enrolment information.
 
+**Data labelling:** Page-level data notices in the prototype indicate the use of real and simulated data. Simulated data are used for prototype demonstration only and are kept separate from the evidence collected during usability testing.
+
 The prototype is an academic demonstration and does not submit registrations to the university's enrolment system.
