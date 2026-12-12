@@ -1,12 +1,10 @@
-# UM CourseWise
-
-CISC2007 Group G — Course Planning Prototype
+# CISC2007 Group G — UM CourseWise
 
 This browser-based prototype supports course comparison (R3) and prerequisite and timetable-conflict checks (R4). The interface is in Chinese, with English course titles.
 
 ## 1. Open the prototype
 
-Open `index.html` (or `Final.html` in the submission package) in a desktop web browser with JavaScript enabled. If the file opens in a text editor, right-click it and choose **Open With**, then select a web browser. Extract the files first if they were provided in a ZIP archive.
+Open the online prototype using the link below in a desktop web browser with JavaScript enabled. Alternatively, open the submitted HTML file locally. If the file opens in a text editor, right-click it and choose **Open With**, then select a web browser. Extract the files first if they were provided in a ZIP archive.
 
 The HTML file contains the styles, scripts, images and course data. No installation or build step is required.
 
@@ -28,7 +26,7 @@ Online version: [UM CourseWise](https://xssssss-ss.github.io/um-coursewise/)
 
 ### R4: Check prerequisites and time conflicts
 
-Begin with a newly confirmed **Year 3, Semester 1** plan. The five courses used in the test are **CSCI3012, CSCI3022, CSCI2008, CSCI2007 and CSCI3014**.
+The five courses used in the test are **CSCI3012, CSCI3022, CSCI2008, CSCI2007 and CSCI3014**. **CSCI2006** is used to demonstrate the prerequisite requirement.
 
 **Prerequisite check**
 
@@ -48,4 +46,8 @@ Set CSCI2006 to incomplete **after** confirming the semester plan. Confirming th
 
 To restart the demonstration, expand **本学期计划**, select the semester and confirm again. This rebuilds the timetable, clears the comparison area and resets compulsory-course completion defaults. Reapply the CSCI2006 setting before demonstrating the prerequisite restriction.
 
-The prototype stores progress and layout settings locally in the browser. Its dataset combines existing course materials with simulated content for demonstration. It is an academic prototype and does not submit registrations to the university's enrollment system.
+The prototype stores progress and layout settings locally in the browser.
+
+The dataset is primarily based on collected course information. Simulated data are used only where specific course information is unavailable.
+
+The prototype is an academic demonstration and does not submit registrations to the university's enrollment system.
