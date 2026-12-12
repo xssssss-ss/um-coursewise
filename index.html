@@ -2415,8 +2415,7 @@ function queryTypeMatches(course) {
 
   function ttShowTimeConflict(key, lab, conflicts) {
     const section = ttSections.get(key);
-    const returnToPicker = $('ttDialog').open || !!ttPendingConflict?.returnToPicker;
-    ttPendingConflict = {key,lab,conflictKeys:conflicts.map(item=>item.key),returnToPicker};
+    ttPendingConflict = {key,lab,conflictKeys:conflicts.map(item=>item.key)};
     if ($('ttDialog').open) $('ttDialog').close();
     $('ttTimeConflictCandidate').innerHTML = `<strong>${escapeHtml(section.code)} · ${escapeHtml(displayName(byCode.get(section.code)))}</strong><span>Section ${escapeHtml(section.section)}${lab ? ' · '+escapeHtml(lab) : ''}</span>`;
     $('ttTimeConflictMessage').textContent = `新课程尚未加入。替换将移除以下 ${conflicts.length} 门课程：`;
@@ -2432,10 +2431,10 @@ function queryTypeMatches(course) {
     const pending = ttPendingConflict;
     ttPendingConflict = null;
     $('ttTimeConflictDialog').close();
-    if (pending?.returnToPicker) {
-      $('ttDialog').showModal();
-      $('ttSectionOptions').querySelector(`[data-tt-select="${pending.key}"]`)?.focus();
-    } else $('ttAdd').focus();
+    // Keeping the timetable ends this add attempt; do not reopen the section picker.
+    if ($('ttDialog').open) $('ttDialog').close();
+    if (pending) showToast('已保留原有课程，新课程未加入课表');
+    $('ttAdd').focus();
   }
 
   function ttReplaceConflictingCourses() {
